@@ -36,3 +36,11 @@ Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
+
+---
+
+## Author
+
+**Anisa Zaib**
+
+GitHub: [@anisazaib529-coder](https://github.com/anisazaib529-coder)
